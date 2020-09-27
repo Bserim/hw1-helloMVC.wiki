@@ -17,13 +17,14 @@
 
 - id와 password가 빈칸이거나 혹은 중간에 공백이 있을 경우 error창이 뜬다.
 
-`if(id.indexOf(" ") != -1 || password.indexOf(" ") != -1) {
-   page="/view/error.jsp";
-}
+		`if(id.indexOf(" ") != -1 || password.indexOf(" ") != -1) {
+			page="/view/error.jsp";
+		}
 
-if(id.isEmpty() || password.isEmpty()) {
-   page="/view/error.jsp";
-}`
+
+		if(id.isEmpty() || password.isEmpty()) {
+			page="/view/error.jsp";
+		}`
 
 - 이름, 이메일, 성별은 입력을 하지 않아도 회원가입이 가능하다.
 
