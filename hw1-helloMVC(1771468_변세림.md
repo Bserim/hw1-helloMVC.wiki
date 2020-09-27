@@ -3,7 +3,8 @@
 ## **[DoRegister.java]**
 
 - "registerForm"에서 받아온 정보를 customer에 저장해주는 역할을 한다.
-		`Customer customer = new Customer(request.getParameter("id")
+		
+                       `Customer customer = new Customer(request.getParameter("id")
 					,request.getParameter("password")
 					,request.getParameter("name")
 					,request.getParameter("gender")
