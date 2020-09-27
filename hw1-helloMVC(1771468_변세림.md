@@ -3,26 +3,26 @@
 ## **[DoRegister.java]**
 
 - "registerForm"에서 받아온 정보를 customer에 저장해주는 역할을 한다.
-`			Customer customer = new Customer(request.getParameter("id")`
-					`,request.getParameter("password")`
-					`,request.getParameter("name")`
-					`,request.getParameter("gender")`
-					`,request.getParameter("email")`
-					`);`
+		`Customer customer = new Customer(request.getParameter("id")
+					,request.getParameter("password")
+					,request.getParameter("name")
+					,request.getParameter("gender")
+					,request.getParameter("email")
+					);
 
-`			service.addCustomer(customer);`
-	                `request.setAttribute("customer", customer);`
+			service.addCustomer(customer);
+	                request.setAttribute("customer", customer);`
 
 - id와 password가 빈칸이거나 혹은 중간에 공백이 있을 경우 error창이 뜬다.
 
-`		if(id.indexOf(" ") != -1 || password.indexOf(" ") != -1) {`
-			`page="/view/error.jsp";`
-		`}`
+		`if(id.indexOf(" ") != -1 || password.indexOf(" ") != -1) {
+			page="/view/error.jsp";
+		}
 
 
-		`if(id.isEmpty() || password.isEmpty()) {`
-			`page="/view/error.jsp";`
-		`}`
+		if(id.isEmpty() || password.isEmpty()) {
+			page="/view/error.jsp";
+		}`
 
 - 이름, 이메일, 성별은 입력을 하지 않아도 회원가입이 가능하다.
 
