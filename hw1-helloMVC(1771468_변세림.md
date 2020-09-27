@@ -33,7 +33,7 @@
 
 ## **[registerForm]**
 - 아이디, 비밀번호, 이름, 성별, 이메일을 입력할 수 있는 폼이다.
-
+![](file:///C:/Users/serim/Desktop/form.PNG)
 
 ## **[registerSuccess]**
 - 회원가입에 성공했을 경우 뜨는 창으로 본인이 가입시 적은 정보를 확인할 수 있다.
