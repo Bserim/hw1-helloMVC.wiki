@@ -4,15 +4,16 @@
 
 - "registerForm"에서 받아온 정보를 customer에 저장해주는 역할을 한다.
 		
-`Customer customer = new Customer(request.getParameter("id")
-   ,request.getParameter("password")
-   ,request.getParameter("name")
-   ,request.getParameter("gender")
-   ,request.getParameter("email")
-);
+			`Customer customer = new Customer(request.getParameter("id")
+					,request.getParameter("password")
+					,request.getParameter("name")
+					,request.getParameter("gender")
+					,request.getParameter("email")
+					);
+			
+			service.addCustomer(customer);
+	                request.setAttribute("customer", customer);`
 
-service.addCustomer(customer);
-request.setAttribute("customer", customer);`
 
 - id와 password가 빈칸이거나 혹은 중간에 공백이 있을 경우 error창이 뜬다.
 
