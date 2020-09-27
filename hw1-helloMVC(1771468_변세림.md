@@ -12,7 +12,7 @@
 					);
 			
 			service.addCustomer(customer);
-	                request.setAttribute("customer", customer);`
+	           request.setAttribute("customer", customer);`
 
 
 - id와 password가 빈칸이거나 혹은 중간에 공백이 있을 경우 error창이 뜬다.
